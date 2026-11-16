@@ -1,0 +1,95 @@
+{
+  "upgrades": {
+    "paths": 3,
+    "maxLevel": 5,
+    "secondaryPathCap": 2,
+    "costMultipliers": [
+      0.4,
+      0.6,
+      0.9,
+      1.6,
+      3.0
+    ],
+    "costRounding": 5
+  },
+  "towers": [
+    {
+      "id": "soldier",
+      "name": "Turret",
+      "cost": 100,
+      "range": 80,
+      "fireIntervalSec": 0.6,
+      "damage": 1,
+      "damageType": "bullet"
+    },
+    {
+      "id": "gunner",
+      "name": "Gunner",
+      "cost": 150,
+      "range": 75,
+      "fireIntervalSec": 0.25,
+      "damage": 1,
+      "damageType": "bullet"
+    },
+    {
+      "id": "sniper",
+      "name": "Sniper",
+      "cost": 200,
+      "range": "global",
+      "fireIntervalSec": 1.6,
+      "damage": 3,
+      "damageType": "bullet"
+    },
+    {
+      "id": "grenadier",
+      "name": "Grenadier",
+      "cost": 250,
+      "range": 110,
+      "fireIntervalSec": 2.2,
+      "damage": 2,
+      "damageType": "explosive",
+      "blastRadius": 48
+    },
+    {
+      "id": "flamethrower",
+      "name": "Flamer",
+      "cost": 175,
+      "range": 55,
+      "fireIntervalSec": 0.3,
+      "damage": 1,
+      "damageType": "fire"
+    },
+    {
+      "id": "tesla",
+      "name": "Tesla",
+      "cost": 350,
+      "range": 90,
+      "fireIntervalSec": 1.4,
+      "damage": 2,
+      "damageType": "electric",
+      "chainCount": 3,
+      "chainRange": 55
+    },
+    {
+      "id": "trapper",
+      "name": "Barbed Wire",
+      "cost": 125,
+      "range": 100,
+      "fireIntervalSec": 3.5,
+      "damage": 1,
+      "damageType": "trap",
+      "wireDurability": 6
+    },
+    {
+      "id": "ice",
+      "name": "Ice",
+      "cost": 300,
+      "range": 68,
+      "fireIntervalSec": 1.0,
+      "damage": 0,
+      "damageType": "frost",
+      "slowFactor": 0.45,
+      "slowDurationSec": 2.0
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "totalWaves": 40,
+  "bossInterval": 10,
+  "normalWave": {
+    "zombieCount": "10 + (wave-1) * 4",
+    "spawnIntervalSec": "max(0.25, 1.2 - (wave-1) * 0.025)",
+    "runners": "from wave 3, every 5th zombie (index % 5 == 4)",
+    "brutes": "from wave 6, every 7th zombie (index % 7 == 6)"
+  },
+  "bossWave": {
+    "zombies": [
+      "megaBoss"
+    ],
+    "spawnIntervalSec": 1.2,
+    "scaling": "tier = wave / 10; health doubles each tier (50 at wave 10, 100 at wave 20); reward = 500 x tier; four boss art styles"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "maps": [
+    {
+      "name": "Winding Creek",
+      "difficulty": "Beginner",
+      "lanes": 1,
+      "blurb": "One long, lazy, curving road. Lots of time to shoot."
+    },
+    {
+      "name": "Meadow Run",
+      "difficulty": "Intermediate",
+      "lanes": 1,
+      "blurb": "A small, tight map. Zombies are on you fast."
+    },
+    {
+      "name": "X Marks the Spot",
+      "difficulty": "Intermediate",
+      "lanes": 2,
+      "blurb": "Two curving roads cross in the middle, then meet at the base."
+    },
+    {
+      "name": "Bullseye",
+      "difficulty": "Hard",
+      "lanes": 1,
+      "blurb": "A huge spiral that winds in to the middle."
+    },
+    {
+      "name": "Three Rivers",
+      "difficulty": "Hard",
+      "lanes": 3,
+      "blurb": "Three winding roads from three sides meet near the base."
+    },
+    {
+      "name": "Gauntlet",
+      "difficulty": "Hard",
+      "lanes": 4,
+      "blurb": "Four winding roads of different lengths all lead to the base in the middle."
+    }
+  ]
+}
