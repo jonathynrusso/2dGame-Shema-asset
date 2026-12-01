@@ -20,7 +20,12 @@
       "range": 80,
       "fireIntervalSec": 0.6,
       "damage": 1,
-      "damageType": "bullet"
+      "damageType": "bullet",
+      "upgradePaths": [
+        "Rapid Fire (fire rate)",
+        "Heavy Rounds (damage)",
+        "Long Range (range)"
+      ]
     },
     {
       "id": "gunner",
@@ -29,7 +34,12 @@
       "range": 75,
       "fireIntervalSec": 0.25,
       "damage": 1,
-      "damageType": "bullet"
+      "damageType": "bullet",
+      "upgradePaths": [
+        "Rapid Fire (fire rate)",
+        "Heavy Rounds (damage)",
+        "Long Range (range)"
+      ]
     },
     {
       "id": "sniper",
@@ -38,7 +48,13 @@
       "range": "global",
       "fireIntervalSec": 1.6,
       "damage": 3,
-      "damageType": "bullet"
+      "damageType": "bullet",
+      "upgradePaths": [
+        "Armor Piercing (damage)",
+        "Rapid Bolt (fire rate)",
+        "Shrapnel (splash on hit)"
+      ],
+      "notes": "Never misses. Shrapnel upgrade adds splash (radius 14 + 6 per level, half damage to neighbours)."
     },
     {
       "id": "grenadier",
@@ -48,7 +64,18 @@
       "fireIntervalSec": 2.2,
       "damage": 2,
       "damageType": "explosive",
-      "blastRadius": 48
+      "blastRadius": 48,
+      "upgradePaths": [
+        "Big Blast (blast radius)",
+        "Heavy Shell (damage)",
+        "Quick Load (fire rate)"
+      ],
+      "ability": {
+        "name": "Barrage",
+        "cost": 200,
+        "cooldownSec": 50,
+        "effect": "4 explosive damage to every zombie on the map"
+      }
     },
     {
       "id": "flamethrower",
@@ -57,7 +84,12 @@
       "range": 55,
       "fireIntervalSec": 0.3,
       "damage": 1,
-      "damageType": "fire"
+      "damageType": "fire",
+      "upgradePaths": [
+        "Hotter Flame (damage)",
+        "Long Burn (range)",
+        "Quick Burst (fire rate)"
+      ]
     },
     {
       "id": "tesla",
@@ -68,17 +100,35 @@
       "damage": 2,
       "damageType": "electric",
       "chainCount": 3,
-      "chainRange": 55
+      "chainRange": 55,
+      "upgradePaths": [
+        "Long Arc (chain jumps + reach)",
+        "High Voltage (damage)",
+        "Overcharge (fire rate)"
+      ],
+      "ability": {
+        "name": "Surge",
+        "cost": 120,
+        "cooldownSec": 30,
+        "effect": "3 electric damage to every zombie in range"
+      }
     },
     {
       "id": "trapper",
       "name": "Barbed Wire",
-      "cost": 125,
+      "cost": 175,
       "range": 100,
       "fireIntervalSec": 3.5,
       "damage": 1,
       "damageType": "trap",
-      "wireDurability": 6
+      "wireDurability": 6,
+      "upgradePaths": [
+        "Heavy Wire (durability)",
+        "Sharp Barbs (damage)",
+        "Quick Lay (lay rate)"
+      ],
+      "maxWiresPerTower": 10,
+      "notes": "Lays wire on random road spots in range, only while a wave is running. Overlapping wires each hit."
     },
     {
       "id": "ice",
@@ -89,7 +139,19 @@
       "damage": 0,
       "damageType": "frost",
       "slowFactor": 0.45,
-      "slowDurationSec": 2.0
+      "slowDurationSec": 2.0,
+      "upgradePaths": [
+        "Deep Freeze (slow strength + time)",
+        "Wide Chill (range)",
+        "Rapid Pulse (fire rate)"
+      ],
+      "ability": {
+        "name": "Flash Freeze",
+        "cost": 150,
+        "cooldownSec": 40,
+        "effect": "Freezes every zombie for 3s (bosses move at 25%)"
+      }
     }
-  ]
+  ],
+  "abilityRules": "Abilities cost money per use, recharge per tower, and work only during a wave with zombies on the map."
 }

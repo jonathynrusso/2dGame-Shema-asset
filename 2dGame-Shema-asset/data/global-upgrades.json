@@ -1,0 +1,36 @@
+{
+  "currency": "scrap",
+  "scrapPerWave": 5,
+  "scrapForWin": 100,
+  "maxLevel": 5,
+  "costs": [
+    30,
+    60,
+    120,
+    240,
+    480
+  ],
+  "upgrades": [
+    {
+      "id": "fireRate",
+      "name": "Rapid Fire",
+      "effectPerLevel": "all towers fire 4% faster"
+    },
+    {
+      "id": "range",
+      "name": "Long Range",
+      "effectPerLevel": "all towers reach 3% further"
+    },
+    {
+      "id": "startingCash",
+      "name": "Starting Cash",
+      "effectPerLevel": "+$25 at the start of each run"
+    },
+    {
+      "id": "waveBonus",
+      "name": "Wave Bonus",
+      "effectPerLevel": "+$5 each time a wave is cleared"
+    }
+  ],
+  "storage": "On the device (UserDefaults), one slot per signed-in account and one for the guest profile."
+}
